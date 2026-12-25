@@ -855,7 +855,7 @@ footer .social-icons a:hover {
 
 .section-work {
   padding: 100px 0 100px;
-  background: linear-gradient(165deg, #EBEAF3 0%, rgb(225.7272727273, 224.2636363636, 237.4363636364) 50%, rgb(238.0909090909, 237.2454545455, 244.8545454545) 100%);
+  background: linear-gradient(165deg, #EBEAF3 0%, #e2e0ed 50%, #eeedf5 100%);
   position: relative;
   overflow: hidden;
 }
@@ -904,6 +904,21 @@ footer .social-icons a:hover {
     font-size: 4.7rem;
     margin: 16px 0 70px;
   }
+}
+.section-work .product-heading {
+  margin-top: 90px;
+}
+@media (min-width: 1200px) {
+  .section-work .product-heading {
+    margin-top: 140px;
+  }
+}
+.section-work .product-picture {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 24px;
+  box-shadow: 0 24px 48px rgba(53, 50, 94, 0.2), 0 12px 24px rgba(53, 50, 94, 0.12);
 }
 .section-work .product-showcase {
   display: flex;
@@ -1074,7 +1089,7 @@ footer .social-icons a:hover {
   }
 }
 .section-work .product-visual-card {
-  background: linear-gradient(145deg, #35325D 0%, rgb(41.6587412587, 39.3006993007, 73.0993006993) 100%);
+  background: linear-gradient(145deg, #35325D 0%, #2a2749 100%);
   border-radius: 24px;
   padding: 36px;
   color: #fff;
