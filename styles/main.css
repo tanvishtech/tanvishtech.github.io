@@ -1053,6 +1053,17 @@ footer .social-icons a:hover {
   background-size: 70%;
   box-shadow: 0 2px 8px rgba(106, 97, 229, 0.3);
 }
+.section-work .product-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+}
+.section-work .product-store img {
+  display: block;
+  width: 188px;
+  height: 56px;
+}
 .section-work .product-cta {
   display: inline-block;
   text-decoration: none;
